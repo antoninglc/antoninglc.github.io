@@ -249,6 +249,17 @@
     color: var(--text-primary);
 }
 
+/* Titre avec un mot très long (ex. « FONCTIONNENT ») : plus petit sur téléphone pour ne pas déborder */
+@media (max-width: 600px) {
+    .pd-minimal-hero .pd-hero-title.is-long {
+        font-size: 8.6vw;
+    }
+
+    .pd-minimal-hero .pd-hero-title.is-long span {
+        font-size: 0.75em;
+    }
+}
+
 .pd-minimal-hero .pd-hero-title span {
     display: block;
     font-size: 0.55em;
@@ -1628,6 +1639,11 @@
     margin-top: 2.5rem;
 }
 
+/* Variante à 3 cartes sur une ligne (repasse sur 1 colonne sous 900px, comme les autres) */
+.cz-cards.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
 .cz-card {
     padding: 1.6rem 1.6rem 1.75rem;
     border-radius: 16px;
@@ -1708,6 +1724,7 @@
 @media (max-width: 900px) {
 
     .cz-cards,
+    .cz-cards.cols-3,
     .cz-pistes,
     .cz-split {
         grid-template-columns: 1fr;
@@ -1973,4 +1990,49 @@
         flex-wrap: wrap;
         gap: 6px;
     }
+}
+
+/* =========================================
+   PRIX : en jaune pour ressortir du bleu
+========================================= */
+:root {
+    --award: #F5D46B;
+    --award-line: rgba(245, 212, 107, 0.55);
+    --award-fill: rgba(245, 212, 107, 0.12);
+}
+
+/* Badge en haut d'une page projet */
+.pd-badge.award {
+    color: var(--award);
+    border-color: var(--award-line);
+    background: var(--award-fill);
+}
+
+/* Étiquette posée sur la vignette, dans le catalogue des projets */
+.project-award {
+    position: absolute;
+    top: 0.9rem;
+    left: 0.9rem;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--award-line);
+    background: rgba(20, 17, 6, 0.85);
+    color: var(--award);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+/* Petite étoile devant le texte */
+.project-award::before {
+    content: "★";
+    font-size: 0.8rem;
+    letter-spacing: 0;
 }

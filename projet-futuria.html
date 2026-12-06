@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FuTUrIA 2050 — Article web · AGL</title>
+    <meta name="description" content="FuTUrIA 2050 : un article de webmagazine écrit comme un carnet de bord à deux voix, où deux étudiants de 2025 découvrent le campus de l'IUT de Lannion en 2050.">
+    <meta name="author" content="Antonin Guillotot-Lechien">
+    <!-- Aperçu lors d'un partage (LinkedIn, Messenger, mail...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Antonin Guillotot-Lechien · Portfolio">
+    <meta property="og:title" content="FuTUrIA 2050 — Article web · AGL">
+    <meta property="og:description" content="FuTUrIA 2050 : un article de webmagazine écrit comme un carnet de bord à deux voix, où deux étudiants de 2025 découvrent le campus de l'IUT de Lannion en 2050.">
+    <meta property="og:image" content="img/projets/thumbs/futuria.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="img/meta/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="img/meta/favicon-512.png">
+    <link rel="apple-touch-icon" href="img/meta/apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projets.css">
+    <link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/vtf-gulax" rel="stylesheet">
+</head>
+
+<body>
+    <div class="reading-progress-bar"></div>
+    <div class="bg-container"></div>
+
+    <!-- ENTRANCE LOADER -->
+    <div id="loader">
+        <div class="loader-logo-container">
+            <img src="img/letter_logo_blanc.png" alt="Logo AGL" class="loader-logo">
+            <div class="loader-glow"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor">
+        <div class="cursor-tag">Voir</div>
+    </div>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="logo">
+                <a href="index.html" class="logo-text">
+                    <img src="img/letter_logo_blanc.png" alt="Logo Antonin Guillotot-Lechien">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="index.html#expertise">À propos</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html#propos">À propos</a></li>
+                <li><a href="index.html#expertise">Expertise</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="pd-container pd-minimal-layout">
+
+        <!-- HERO -->
+        <div class="pd-minimal-hero reveal">
+            <div class="pd-hero-top-bar">
+                <a href="projets.html" class="pd-back-link">← Tous les projets</a>
+                <div class="pd-hero-badges">
+                    <span class="pd-badge">Rédaction web · SEO</span>
+                    <span class="pd-badge accent">BUT MMI · 2025</span>
+                </div>
+            </div>
+
+            <h1 class="pd-hero-title">
+                FuTUrIA 2050
+                <span>Article web</span>
+            </h1>
+
+            <p class="pd-hero-lead">
+                Un carnet de bord à deux voix : deux étudiants de 2025 découvrent le campus de l'IUT de Lannion en 2050.
+            </p>
+
+            <div class="pd-hero-actions">
+                <a href="https://futuria2050.wordpress.com/2025/12/17/nouveaux-espaces-a-liut-de-lannion-notre-visite-du-campus/"
+                    class="btn-action-primary" target="_blank" rel="noopener">Lire l'article ↗</a>
+            </div>
+
+            <div class="pd-minimal-specs-strip">
+                <div class="pd-strip-item">
+                    <span class="pd-strip-label">Rôle</span>
+                    <span class="pd-strip-val">Rédaction, SEO & publication</span>
+                </div>
+                <div class="pd-strip-item">
+                    <span class="pd-strip-label">Cadre</span>
+                    <span class="pd-strip-val">R3.06 · R3.08 · BUT MMI · 2025</span>
+                </div>
+                <div class="pd-strip-item">
+                    <span class="pd-strip-label">Outil</span>
+                    <span class="pd-strip-val">WordPress</span>
+                </div>
+                <div class="pd-strip-item">
+                    <span class="pd-strip-label">Équipe</span>
+                    <span class="pd-strip-val">Binôme avec Arthur Bodic</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- APERÇU -->
+        <section id="apercu" class="pd-section reveal">
+            <figure class="cz-screen">
+                <div class="cz-screen-img">
+                    <img src="img/projets/futuria/mur-vegetal.jpg" width="1400" height="990"
+                        alt="Photomontage : la façade du bâtiment du Crous de l'IUT de Lannion, recouverte de bandes végétales et de jardinières fleuries">
+                </div>
+                <figcaption><span class="cz-role-tag">Visuel</span>Le mur végétalisé du Crous, imaginé en 2050. Photomontage
+                    d'Arthur Bodic.</figcaption>
+            </figure>
+        </section>
+
+        <!-- CHIFFRES CLÉS -->
+        <section class="pd-section reveal">
+            <div class="cz-figures">
+                <div class="cz-figure">
+                    <span class="cz-figure-num">6</span>
+                    <span class="cz-figure-label cz-mono">Espaces du campus découverts</span>
+                </div>
+                <div class="cz-figure">
+                    <span class="cz-figure-num">3</span>
+                    <span class="cz-figure-label cz-mono">Versions de l'article</span>
+                </div>
+                <div class="cz-figure">
+                    <span class="cz-figure-num">13</span>
+                    <span class="cz-figure-label cz-mono">Mots-clés SEO</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BRIEF -->
+        <section id="contexte" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">01 / LE BRIEF</span>
+            </div>
+            <div class="cz-context">
+                <h2 class="pd-section-title">Imaginer le campus de 2050.</h2>
+                <p>
+                    Toute la promo a créé un webmagazine, FuTUrIA 2050, avec un fil conducteur : deux étudiants de
+                    l'IUT de Lannion, venus de 2025, découvrent leur école en 2050. Le magazine suit leur journée
+                    heure par heure, en 11 articles. Le nôtre, c'est 12 h : les nouveaux espaces du campus.
+                </p>
+                <p>
+                    Le cahier des charges demandait un équilibre entre réalisme et utopie, et de parler d'environnement,
+                    de conditions d'étude et de qualité de vie. Je me suis occupé de l'écriture, de la structure, du
+                    SEO et de la publication. Arthur a créé les visuels.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONCEPT -->
+        <section id="concept" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">02 / LE CONCEPT</span>
+                <h2 class="pd-section-title">Un carnet de bord à deux voix</h2>
+            </div>
+            <div class="cz-context">
+                <p>
+                    Malik et Laura racontent leur pause de midi, de 12 h à 14 h, étape par étape. Chaque entrée porte
+                    deux heures : celle de 2025, et une heure de 2050 inventée. Un ton simple, de journal intime, pour
+                    faire ressentir la surprise et le contraste entre les deux époques.
+                </p>
+            </div>
+            <div class="cz-cards cols-3">
+                <div class="cz-card">
+                    <span class="cz-card-kicker">12:17 · 896hj</span>
+                    <h4>Le mur végétalisé</h4>
+                    <p>Malik découvre la façade du Crous devenue verte.</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">12:25 · 841lp</span>
+                    <h4>La terrasse du RU</h4>
+                    <p>Laura peut enfin déjeuner dehors.</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">12:54 · 258iz</span>
+                    <h4>L'espace ZEN</h4>
+                    <p>Malik trouve une bulle de calme entre deux cours.</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">13:18 · 423pa</span>
+                    <h4>La BU modernisée</h4>
+                    <p>Laura emprunte une tablette à la place des livres.</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">13:47 · 167xr</span>
+                    <h4>Le potager Vege'Lan</h4>
+                    <p>Une initiative étudiante qui nourrit le RU.</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">14:02 · 724ps</span>
+                    <h4>Le gymnase modulable</h4>
+                    <p>Et un sport mystérieux, à découvrir dans l'article suivant.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VISUELS -->
+        <section id="visuels" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">03 / TEXTE ET IMAGES</span>
+                <h2 class="pd-section-title">Écrire avec les visuels</h2>
+            </div>
+            <div class="cz-context">
+                <p>
+                    Arthur dessinait les espaces à partir de nos descriptions. On ajustait ensuite le texte et les images
+                    ensemble, pour qu'ils se complètent.
+                </p>
+            </div>
+            <div class="cz-pistes">
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/plan.jpg" width="1400" height="990"
+                            alt="Plan dessiné du campus, avec l'emplacement du potager, de l'espace ZEN, de la BU, de l'extension du RU et du gymnase">
+                    </div>
+                    <figcaption><strong>Le plan</strong>Pour situer chaque étape sur le campus.</figcaption>
+                </figure>
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/terrasse.jpg" width="1400" height="990"
+                            alt="Photomontage : une terrasse surélevée et végétalisée ajoutée devant le restaurant universitaire, sous un grand soleil dessiné">
+                    </div>
+                    <figcaption><strong>La terrasse du RU</strong>Photomontage sur une vraie photo du campus.
+                    </figcaption>
+                </figure>
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/espace-zen.jpg" width="1400" height="990"
+                            alt="Illustration de l'espace ZEN : poufs colorés, fauteuil suspendu, étagère de jeux et plafond en lattes de bois">
+                    </div>
+                    <figcaption><strong>L'espace ZEN</strong>Poufs, hamac et petits jeux.</figcaption>
+                </figure>
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/bu.jpg" width="1400" height="990"
+                            alt="Illustration : une main tient une tablette affichant un livre numérique, devant une étagère de la BU">
+                    </div>
+                    <figcaption><strong>La BU</strong>Toute la connaissance sur une tablette.</figcaption>
+                </figure>
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/potager.jpg" width="1400" height="990"
+                            alt="Illustration du potager : pieds de tomates, salades, carottes et citrouilles devant un bâtiment de l'IUT">
+                    </div>
+                    <figcaption><strong>Le potager</strong>Tomates, salades et citrouilles au pied des bâtiments.
+                    </figcaption>
+                </figure>
+                <figure class="cz-screen cz-piste">
+                    <div class="cz-screen-img">
+                        <img src="img/projets/futuria/mur-vegetal.jpg" width="1400" height="990"
+                            alt="Photomontage du mur végétalisé du Crous">
+                    </div>
+                    <figcaption><strong>Le mur végétalisé</strong>La première découverte de Malik.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- SEO -->
+        <section id="seo" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">04 / LE RÉFÉRENCEMENT</span>
+                <h2 class="pd-section-title">Du SEO sans casser le récit</h2>
+            </div>
+            <div class="cz-context">
+                <p>
+                    Les mots-clés devaient s'intégrer naturellement dans la voix de Malik et Laura, une à trois fois
+                    chacun, sans jamais sonner comme une publicité.
+                </p>
+            </div>
+            <div class="cz-cards">
+                <div class="cz-card">
+                    <span class="cz-card-kicker">Génériques</span>
+                    <h4>Un mot, une portée large</h4>
+                    <p>Université · Futur · Aménagements</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">Moyenne traîne</span>
+                    <h4>Deux à trois mots</h4>
+                    <p>Campus futur · Espaces verts · Nouveaux espaces</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">Longue traîne</span>
+                    <h4>Quatre mots ou plus</h4>
+                    <p>Université en 2050 · Les espaces scolaires innovants · Campus écologique et durable · Vie
+                        étudiante dans le futur</p>
+                </div>
+                <div class="cz-card">
+                    <span class="cz-card-kicker">Locaux</span>
+                    <h4>Ancrer l'article à Lannion</h4>
+                    <p>IUT de Lannion · Université de Rennes · Campus futur à Lannion</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DÉMARCHE -->
+        <section id="demarche" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">05 / DÉMARCHE</span>
+                <h2 class="pd-section-title">Trois versions jusqu'à la publication</h2>
+            </div>
+            <div class="cz-steps">
+                <div class="cz-step">
+                    <span class="cz-step-num">01</span>
+                    <h4>Imaginer</h4>
+                    <p>Le concept, les personnages et le parcours, à deux.</p>
+                </div>
+                <div class="cz-step">
+                    <span class="cz-step-num">02</span>
+                    <h4>Écrire</h4>
+                    <p>V1 : mes chapitres sur le mur, la terrasse, l'espace ZEN et le potager.</p>
+                </div>
+                <div class="cz-step">
+                    <span class="cz-step-num">03</span>
+                    <h4>Référencer</h4>
+                    <p>V2 et V3 : double horaire, mots-clés, liens vers les autres articles.</p>
+                </div>
+                <div class="cz-step">
+                    <span class="cz-step-num">04</span>
+                    <h4>Publier</h4>
+                    <p>Mise en forme et mise en ligne sur WordPress.</p>
+                </div>
+            </div>
+            <div class="cz-stack">
+                <span class="pd-skill-tag">Rédaction web</span>
+                <span class="pd-skill-tag">Storytelling</span>
+                <span class="pd-skill-tag">SEO</span>
+                <span class="pd-skill-tag">Ligne éditoriale</span>
+                <span class="pd-skill-tag">WordPress</span>
+                <span class="pd-skill-tag">Coordination éditoriale</span>
+            </div>
+        </section>
+
+        <!-- BILAN -->
+        <section id="bilan" class="pd-section reveal">
+            <div class="pd-section-header">
+                <span class="pd-section-tag">06 / CE QUE J'EN RETIENS</span>
+            </div>
+            <div class="cz-takeaways">
+                <div class="cz-takeaway">
+                    <strong>Raconter pour informer</strong>
+                    <p>Un récit à deux voix rend un sujet d'aménagement facile à lire.</p>
+                </div>
+                <div class="cz-takeaway">
+                    <strong>Écrire pour le web</strong>
+                    <p>Des mots-clés placés sans casser le ton des personnages.</p>
+                </div>
+                <div class="cz-takeaway">
+                    <strong>Le texte et l'image, ensemble</strong>
+                    <p>Ajuster l'un à l'autre jusqu'à ce qu'ils se complètent.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NAVIGATION -->
+        <div class="pd-next-prev-grid reveal">
+            <a href="projet-lcdv-identite.html" class="pd-nav-card prev">
+                <span class="pd-nav-card-sub">← Projet précédent</span>
+                <h3 class="pd-nav-card-title">LCDV · Identité</h3>
+                <span class="pd-nav-card-arrow">←</span>
+            </a>
+            <a href="projet-demain.html" class="pd-nav-card next">
+                <span class="pd-nav-card-sub">Projet suivant →</span>
+                <h3 class="pd-nav-card-title">deMMain</h3>
+                <span class="pd-nav-card-arrow">→</span>
+            </a>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <!-- Statistiques de visite (GoatCounter, sans cookies) -->
+    <script data-goatcounter="https://antoninglc.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+
+</html>

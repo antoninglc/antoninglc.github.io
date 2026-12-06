@@ -329,6 +329,8 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         filterBtns.forEach(btn => btn.addEventListener('click', () => apply(btn.dataset.filter)));
+        // Au chargement : le compteur du titre reflète le vrai nombre de projets
+        if (countEl) countEl.textContent = `/ ${gridCards.length}`;
     })();
 
     /* =========================================
