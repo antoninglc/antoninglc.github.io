@@ -338,23 +338,32 @@ document.addEventListener('DOMContentLoaded', () => {
     ========================================= */
     const revealElements = document.querySelectorAll('.reveal');
 
-    const revealOptions = {
-        threshold: 0.15,
-        rootMargin: "0px 0px -50px 0px"
-    };
-
+    // Un bloc apparaît quand 15 % de sa hauteur est à l'écran, OU quand il remplit déjà
+    // la moitié de l'écran. Sans cette 2e condition, un bloc très haut (ex. tout le catalogue
+    // sur un petit écran) n'atteint jamais 15 % visibles et reste invisible.
     const revealOnScroll = new IntersectionObserver(function (entries, observer) {
         entries.forEach(entry => {
-            if (entry.isIntersecting) {
+            if (!entry.isIntersecting) return;
+            const screenH = entry.rootBounds ? entry.rootBounds.height : window.innerHeight;
+            if (entry.intersectionRatio >= 0.15 || entry.intersectionRect.height >= screenH * 0.5) {
                 entry.target.classList.add('active');
                 observer.unobserve(entry.target);
             }
         });
-    }, revealOptions);
-
-    revealElements.forEach(el => {
-        revealOnScroll.observe(el);
+    }, {
+        threshold: [0, 0.05, 0.1, 0.15, 0.25, 0.5],
+        rootMargin: "0px 0px -50px 0px"
     });
+
+    revealElements.forEach(el => revealOnScroll.observe(el));
+
+    // Sécurité : tout bloc déjà à l'écran mais resté masqué s'affiche quand même
+    setTimeout(() => {
+        revealElements.forEach(el => {
+            const r = el.getBoundingClientRect();
+            if (!el.classList.contains('active') && r.top < window.innerHeight && r.bottom > 0) el.classList.add('active');
+        });
+    }, 2500);
 
     /* =========================================
        2b. SECTION DIVIDERS ANIMATION
